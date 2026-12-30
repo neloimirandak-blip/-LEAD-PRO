@@ -1,0 +1,10 @@
+# Cloudflare D1 configuration template for Lead Pro
+# Substitua <SEU_DATABASE_ID> pelo UUID gerado por: npx wrangler d1 create leadpro-db
+
+name = "lead-pro"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "leadpro-db"
+database_id = "<SEU_DATABASE_ID>"

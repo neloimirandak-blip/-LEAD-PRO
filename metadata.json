@@ -1,0 +1,6 @@
+{
+  "name": "Lead Pro",
+  "description": "Capte melhor. Qualifique automaticamente. Venda com inteligência. Plataforma SaaS para captação, qualificação automática e gestão comercial de leads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
